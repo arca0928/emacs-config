@@ -12,6 +12,13 @@ file-types = ["tsx"]
 roots = ["tsconfig.json"]
 language-servers = ["ts-ls", "oxlint"]
 
+[[language]]
+name = "typst"
+language-id = "typst"
+file-types = ["typ"]
+roots = ["typst.toml", ".git"]
+language-servers = ["tinymist"]
+
 [language-server.nixd]
 command = "nixd"
 
@@ -22,3 +29,6 @@ args = ["--stdio"]
 [language-server.oxlint]
 command = "oxlint"
 args = ["--lsp"]
+
+[language-server.tinymist]
+command = "tinymist"
